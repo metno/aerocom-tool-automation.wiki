@@ -23,8 +23,11 @@ If you know that you will use only this python version, you can put this line in
 The next step will by default create a sub directory `aerocom-tool-automation`
 * clone the aerocom-automation-tools:  
     `git@github.com:metno/aerocom-tool-automation.git`
-* Run the installation script (not mandantory; script still has to be developed)  
+* Run the installation script (not mandantory)  
 `~/aerocom-tool-automation/install.sh`
+This script puts some symbilic links in `${HOME}/bin`.  
+The directory will be created if it it does not exist. If you are using the standard .bashrc, `${HOME}/bin` will be added to your path when you login the next time.
+
 
 ## Usage
 
