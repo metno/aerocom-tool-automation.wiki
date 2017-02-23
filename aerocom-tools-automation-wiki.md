@@ -13,17 +13,25 @@ The aerocom-tools are mostly run on the Parallel Processing Infrastructure (PPI)
 
 ### Prerequests
 All these commands need to be run on one of the xenial PPI machines (named xvis-m* as of February 2017)
+* login to one of the PPI login nodes:  
+`ssh xvis-m4b`  
 * activate the aerocom python3 environment:  
     `module load aerocom/anaconda3-stable`   
 If you know that you will use only this python version, you can put this line into your .bashrc.
 * create a directory where the aerocom-automation-tools will be cloned to 
 E.g.  
-`mkdir source    
-cd source`   
-The next step will by default create a sub directory `aerocom-tools`
-* Install the aerocom tools:  
-    `git clone git@github.com:metno/aerocom-tools.git`
-* load the IDL module
+```
+    mkdir source    
+    cd source
+```  
+The next step will by default create a sub directory `aerocom-tool-automation`
+* clone the aerocom-automation-tools:  
+    `git@github.com:metno/aerocom-tool-automation.git`
+* Run the installation script (not mandantory)
+```
+cd source/aerocom-tool-automation
+./install.sh
+```
 
 ## Usage
 
