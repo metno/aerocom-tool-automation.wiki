@@ -16,6 +16,11 @@ All these commands need to be run on one of the xenial PPI machines (named xvis-
 * activate the aerocom python3 environment:  
     `module load aerocom/anaconda3-stable`   
 If you know that you will use only this python version, you can put this line into your .bashrc.
+* create a directory where the aerocom-automation-tools will be cloned to 
+E.g.  
+`mkdir source    
+cd source`   
+The next step will by default create a sub directory `aerocom-tools`
 * Install the aerocom tools:  
     `git clone git@github.com:metno/aerocom-tools.git`
 * load the IDL module
