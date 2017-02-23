@@ -23,11 +23,8 @@ If you know that you will use only this python version, you can put this line in
 The next step will by default create a sub directory `aerocom-tool-automation`
 * clone the aerocom-automation-tools:  
     `git@github.com:metno/aerocom-tool-automation.git`
-* Run the installation script (not mandantory)
-```
-cd source/aerocom-tool-automation
-./install.sh
-```
+* Run the installation script (not mandantory; script still has to be developed)  
+`~/aerocom-tool-automation/install.sh`
 
 ## Usage
 
