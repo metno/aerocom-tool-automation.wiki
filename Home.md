@@ -30,4 +30,5 @@ The directory will be created if it it does not exist. If you are using the stan
 
 
 ## Usage
+Please have a look at the [examples](https://github.com/metno/aerocom-tool-automation/wiki/Examples) for now.
 
