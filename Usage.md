@@ -1,5 +1,6 @@
 # Usage
-The package aerocom-tool-automation consists of several programs that might also quite handy to use separately. They provide also a command line interface which is described below. They all provide a help page if you set the -h switch.
+The package aerocom-tool-automation consists of several programs that might also quite handy to use separately. They provide all a command line interface which is described below. They all provide a help page if you set the -h switch.  
+There is one important difference to the aerocom-tools: **The automations software uses the variable names from the aerocom protocol (e.g. od550aer) and not those used by the aerocom-tools (OD550_AER).**
 
 ## WriteIDLIncludeFile
 writes IDL include file for the aerocom-tools and writes the model list file to provide the model names, model years, and observational year.  
@@ -44,9 +45,17 @@ optional arguments:
 
 
 ## GetModelDir
+Return the location of a model (model directory) on the file system.
+
 
 ## GetModelVars
 
+Return the variables in a model directory
+
 ## GetModelYears
 
+Return the years a model directory contains data for. Optionally this is limited to a certain variable
+
 ## GetNewFolder
+
+Find new model directories. As a standard those new from the last two days are returned.
