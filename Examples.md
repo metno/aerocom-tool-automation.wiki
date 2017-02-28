@@ -1,5 +1,5 @@
 # Example collection
-This page is mainly intended to make the usage for JG easier. 
+This page is at the moment mainly intended to make the usage for JG easier. 
 ## CCI Aerosol phase 2
 Usage to plot new satellite retrievals  IASI_DLR.v5.2.*
 ```
