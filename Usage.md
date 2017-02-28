@@ -59,3 +59,7 @@ Return the years a model directory contains data for. Optionally this is limited
 ## GetNewFolder
 
 Find new model directories. As a standard those new from the last two days are returned.
+
+## ModAerocomMain
+Modify aerocom_main.pro and IDL_includefile.pro so that the aerocom-tools can be run in a multiprocessing environment. 
+ An ordinary user should not need to use this module independently. 
