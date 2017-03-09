@@ -18,17 +18,22 @@ All these commands need to be run on one of the xenial PPI machines (named xvis-
 * activate the aerocom python3 environment:  
     `module load aerocom/anaconda3-stable`   
 If you know that you will use only this python version, you can put this line into your .bashrc.
-* To clone the aerocom-automation-tools to the directory *aerocom-automation-tools* in your home type
-`cd`  
+* To clone the aerocom-automation-tools to the directory *aerocom-automation-tools* in your home directory, type  
+    ```
+cd
+```
+  
 The next step will by default create a sub directory `aerocom-tool-automation`
 * clone the aerocom-automation-tools:  
-    `git clone git@github.com:metno/aerocom-tool-automation.git`
+    ```
+git clone git@github.com:metno/aerocom-tool-automation.git
+```
 * Run the installation script (not mandantory)  
-`~/aerocom-tool-automation/install.sh`
+    ```
+~/aerocom-tool-automation/install.sh
+```
 This script puts some symbilic links in `${HOME}/bin`.  
 The directory will be created if it it does not exist. If you are using the standard .bashrc, `${HOME}/bin` will be added to your path when you login the next time.  
-For the final revision another module will be provided to make usage even easier.
-
 
 ## Usage
 Please have a look at the [examples](https://github.com/metno/aerocom-tool-automation/wiki/Examples) for now.
