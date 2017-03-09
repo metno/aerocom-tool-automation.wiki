@@ -35,6 +35,5 @@ git clone git@github.com:metno/aerocom-tool-automation.git
 This script puts some symbilic links in `${HOME}/bin`.  
 The directory will be created if it it does not exist. If you are using the standard .bashrc, `${HOME}/bin` will be added to your path when you login the next time.  
 
-## Usage
-Please have a look at the [examples](https://github.com/metno/aerocom-tool-automation/wiki/Examples) for now.
+Please go on reading the [usage](https://github.com/metno/aerocom-tool-automation/wiki/Usage) page now.
 
