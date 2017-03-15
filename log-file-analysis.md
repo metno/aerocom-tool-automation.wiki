@@ -1,4 +1,4 @@
-After running a number of log files you might be interested which parameters ran successfully and which not. The aerocom-automation-tools provide a small tool to do exactly that:
+After running a number of job using the aerocom-automation-tools you might be interested which parameters ran successfully and which not. The aerocom-automation-tools provide a small tool to do exactly that:
 
 # ATAStats.py
 Help:
