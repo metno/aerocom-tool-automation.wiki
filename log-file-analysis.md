@@ -23,7 +23,7 @@ As a default, it analyses only log files of the current user. To get a list of f
 ```
 ATAStats.py -f
 ```
-You will an output like this:
+You will get an output like this:
 ```
 Failed:
 Model                     | Var          | Year | ObsYear | log file name | Reason
