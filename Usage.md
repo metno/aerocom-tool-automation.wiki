@@ -48,4 +48,4 @@ optional arguments:
 
 ```
 
-If you are interested in using the helper programs as well, you might want to continue on the [helper program](https://github.com/metno/aerocom-tool-automation/wiki/Helper-programs) page.
+You might want to continue with learning about the [helper programs](https://github.com/metno/aerocom-tool-automation/wiki/Helper-programs) or the [log file analysis](https://github.com/metno/aerocom-tool-automation/wiki/log-file-analysis) page.
