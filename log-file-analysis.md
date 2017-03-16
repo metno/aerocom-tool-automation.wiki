@@ -19,7 +19,7 @@ optional arguments:
   -v, --verbose         be verbose
   -a, --allusers        analyse all logfiles, not just your own
 ```
-As a default, it analyses only log files of the current user. To get a list of failed jobs and idea of what went went wrong please use  
+As a default, it analyses only log files of the current user. To get a list of failed jobs and idea of what went wrong please use  
 ```
 ATAStats.py -f
 ```
@@ -78,12 +78,24 @@ GOCART-v4Ed.A2.CTRL       | WET_DUST     | 2006 | 2006    | xvis-m4a_jang_aeroco
 GOCART-v4Ed.A2.CTRL       | WET_SO4      | 2006 | 2006    | xvis-m4a_jang_aerocom-tools_runlog_20170313174808943.log | MeanVal = 0.00000
 GOCART-v4Ed.A2.CTRL       | WET_SS       | 2006 | 2006    | xvis-m4a_jang_aerocom-tools_runlog_20170313174910436.log | MeanVal = 0.00000
 HadGEM2-ESv0.A2.CTRL      | OD550_DUST   | 2008 | 2008    | xvis-m4a_jang_aerocom-tools_runlog_20170313181423507.log | % Execution halted at: AEROCOM_MANIP_HARMONISEGRID   88
-
 HadGEM2-ESv0.A2.CTRL      | SCONC_SO4    | 2006 | 2006    | xvis-m4a_jang_aerocom-tools_runlog_20170313181424750.log | % Execution halted at: AEROCOM_MANIP_HARMONISEGRID   88
-
 HadGEM2-ESv0.A2.CTRL      | WET_SO4      | 2006 | 2006    | xvis-m4a_jang_aerocom-tools_runlog_20170313181528745.log | % Execution halted at: AEROCOM_MANIP_HARMONISEGRID   88
 
-OsloCTM2-v2.A2.CTRL       |              | monthly | monthly | xvis-m4a_jang_aerocom-tools_runlog_20170313190359295.log | % Execution halted at: AEROCOM_READ_MODELMAIN  138
-
-
 ```
+
+At the end of the line you will find a reason why the job did run through if it could identified. This identification might need adjustments for the future.
+
+*In any case the reason is just an indication on what went wrong. For details it is most likely necessary to look into the log file*
+
+Right now the system tries to identify basically three errors:
+* Error in the mean  
+This error is indicated either with the string `MeanVal = 0.00000` or `MeanVal = -NaN`.  
+This error occurs when the overall mean of the read data is either exactly zero or NaN (Note that this means that there was a data file found!). This error points to wrong data. Please check the read data file.
+
+* Program error  
+This error is indicated with the string `% Execution halted at: <procedure name> <line no>`  
+This basically means that there was some error in the noted program. 
+
+* Data reading error  
+This error is indicated with a string like `CHECK: Warning Model GEOS_CHEM_APM_A2_CTRL Var LOAD_BC not properly read`.  
+This basically means that for some reason the data reading went wrong. At this point you have to look at the log file to tell what really happened.
