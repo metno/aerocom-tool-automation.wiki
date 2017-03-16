@@ -28,17 +28,17 @@ module load aerocom-IDL/8.3
     `module load aerocom/anaconda3-stable`   
 If you know that you will use only this python version, you can put this line into your .bashrc.
 * To clone the aerocom-automation-tools to the directory *aerocom-automation-tools* in your home directory, type  
-    ```
+```
 cd
 ```
   
 The next step will by default create a sub directory `aerocom-tool-automation`
 * clone the aerocom-automation-tools:  
-    ```
+```
 git clone git@github.com:metno/aerocom-tool-automation.git
 ```
 * Run the installation script (not mandantory, but recommended)  
-    ```
+```
 ~/aerocom-tool-automation/install.sh
 ```
 This script puts some symbolic links in `${HOME}/bin`.  
