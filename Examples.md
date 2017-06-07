@@ -12,7 +12,7 @@ cd
 cd data/aerocom-tools
 ./StartBatchParam_MT_log.sh batching/CCI_IASI_od550gt1aer.pro batching/CCI_IASI_DLR.v5.2.txt
 ```
-* run only AODTREND and AODTREND95 filters
+* run only AODTREND and AODTREND95 filters for the variable od550aer
 ```
 cd ~/data/aerocom-tool-automation/WriteIDLIncludeFile
 ./WriteIDLIncludeFile.py od550aer AATSR_ADV.v2.30_plume,AATSR_ORAC_v4.01,AATSR_SU_v4.3,AATSR_ensemble.v2.6 ../../aerocom-tools/batching/CCI_latest_AODTREND_od550aer.pro ../../aerocom-tools/batching/CCI_latest.txt 2002,2003,2004,2005,2006,2007,2008,2009,2010,2011,2012 --aodtrend
