@@ -45,3 +45,9 @@ usage: /home/aerocom/bin/EMEPPolar2AerocomLatLon.sh <input file> <model name> <d
 ```
 Note that the output directory has to exist and if the data should be used the name of the last folder should be the same as the model name.
 
+So, the data preparation boils down to the following commands:
+```
+cd /lustre/storeA/project/aerocom/aerocom2/EMEP_SVN_TEST/
+mkdir -p EMEP_TEST_rv4_14.2017.ReportingTest/renamed
+/home/aerocom/bin/EMEPPolar2AerocomLatLon.sh /lustre/storeB/project/fou/kl/emep/ModelRuns/2017_REPORTING/TEST_rv4_14.2015/Base_day.nc EMEP_TEST_rv4_14.2017.ReportingTest 2015 EMEP_TEST_rv4_14.2017.ReportingTest/renamed
+```
