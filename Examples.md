@@ -19,3 +19,29 @@ cd ~/data/aerocom-tool-automation/WriteIDLIncludeFile
 cd ~/data/aerocom-tools
 ./StartBatchParam_MT_log.sh batching/CCI_latest_AODTREND_od550aer.pro batching/CCI_latest.txt
 ```
+## EMEP usage
+This section describes the usage with the EMEP model and it's speciality that it needs a data conversion to aerocom format first.  
+The EMEP model can be run using a lat-lon coordinates or polar stereographic coordinates. If the run to be analysed is using polar stereographic coordinates, the model data needs to be re-projected to lat-lon using cdo as well.
+### lat-lon grid
+The script to convert EMEP model data to an aerocom compatible form is on the PPI:
+```
+/home/aerocom/bin/EMEPLatLon2AerocomLatLon.sh
+```
+
+The parameters are as follows:
+```
+usage: ./EMEPLatLon2AerocomLatLon.sh <input file> <model name> <data year> <output dir>
+```
+Input file is the standard EMEP output file usually named `Base_day.nc`
+
+## polar stereographic grid
+The conversion script is named 
+```
+/home/aerocom/bin/EMEPPolar2AerocomLatLon.sh
+```
+The parameters are:
+```
+usage: /home/aerocom/bin/EMEPPolar2AerocomLatLon.sh <input file> <model name> <data year> <output dir>
+```
+Note that the output directory has to exist and if the data should be used the name of the last folder should be the same as the model name.
+
