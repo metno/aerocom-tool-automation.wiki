@@ -1,6 +1,12 @@
 # Example collection
 This page is at the moment mainly intended to make the usage for JG easier.  
-It uses a more low level way of using the automation-tools.
+It uses mostly a more low level way of using the automation-tools.
+
+## aerocom-tools in other directory than ${HOME}/aerocom-tools:
+```
+aerocom-tool-automation.py --tooldir /home/jang/data/aerocom-tools/ -v CAM4-Oslo-Vcmip5emi2000.A2.CTRL
+```
+
 ## CCI Aerosol phase 2
 Usage to plot new satellite retrievals  IASI_DLR.v5.2.*
 
