@@ -6,7 +6,11 @@ It uses mostly a more low level way of using the automation-tools.
 ```
 aerocom-tool-automation.py --tooldir /home/jang/data/aerocom-tools/ -v CAM4-Oslo-Vcmip5emi2000.A2.CTRL
 ```
-
+## plot observations only (here: new AeronetSun2.0 daily data)
+note that the --modelyear switch is used to plot certain years
+```
+aerocom-tool-automation.py --tooldir /home/jang/data/aerocom-tools/ -v --variable od550aer --modelyear 2000 --obsnetwork AeronetSunSDADaily OBSERVATIONS-ONLY
+```
 ## CCI Aerosol phase 2
 Usage to plot new satellite retrievals  IASI_DLR.v5.2.*
 
