@@ -13,25 +13,37 @@ aerocom-tool-automation.py CAM4-Oslo.A2.CTRL
 ```
 There's more things one can supply via the command line:  
 ```
-jang@xvis-m4a:~/data/aerocom-tool-automation$ ./aerocom-tool-automation.py -h
-usage: aerocom-tool-automation.py [-h] [--obsyear OBSYEAR] [--tooldir TOOLDIR]
-                                  [--nosend] [-v] [--script SCRIPT] [--debug]
-                                  [--numcpu NUMCPU] [--idl IDL] [-o OUTPUTDIR]
+jang@xvis-m4a:~/data/aerocom-tool-automation$ aerocom-tool-automation.py -h
+usage: aerocom-tool-automation.py [-h] [--variable VARIABLE]
+                                  [--modelyear MODELYEAR] [--obsyear OBSYEAR]
+                                  [--tooldir TOOLDIR] [--nosend] [-p] [-v]
+                                  [--script SCRIPT] [--debug]
+                                  [--numcpu NUMCPU] [--idl IDL]
+                                  [--outputdir OUTPUTDIR]
+                                  [--obsnetwork OBSNETWORK]
                                   model
 
 aerocom-automation-tools Program to automate aerocom-tool plotting based on
 just the model name
 
 positional arguments:
-  model                 model names to use; can be a comma separated list;
+  model                 model names to use; can be a comma separated list;use
+                        OBSERVATIONS-ONLY for observations only
 
 optional arguments:
   -h, --help            show this help message and exit
+  --variable VARIABLE   Run only a list of variables. List has to be comma
+                        seperated.
+  --modelyear MODELYEAR
+                        model years to run; use 9999 for climatology, leave
+                        out for all years; comma separated list
   --obsyear OBSYEAR     observation years to run; use 9999 for climatology,
                         leave out for same as model year
   --tooldir TOOLDIR     set the directory of the aerocom-tools; if unset
                         ${HOME}/aerocom-tools/ will be used
   --nosend              switch off webserver upload
+  -p, --print           switch on idl include file name printing to stdout.
+                        Might be useful for external programs
   -v, --verbose         switch on verbosity
   --script SCRIPT       script to start; defaults to
                         <tooldir>/StartScreenWithLogging.sh
@@ -41,10 +53,14 @@ optional arguments:
                         the number of logical cores available.
   --idl IDL             location of the idl binary. Uses $IDL_DIR/bin/idl as
                         default
-  -o OUTPUTDIR, --outputdir OUTPUTDIR
+  --outputdir OUTPUTDIR
                         directory where the idl include files will be put.
                         Default is <tooldir>/batching. Directory needs to
                         exist.
+  --obsnetwork OBSNETWORK
+                        run all variables for a certain obs network; Supported
+                        are AERONETSun2.0, AERONETSunNRT, AeronetSunSDADaily,
+                        AeronetSunV3L15Daily, EAAQeRep, EBASMC
 
 ```
 
