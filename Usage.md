@@ -9,6 +9,12 @@ The most basic usage is to just start the aerocom-automation-tools for a single 
 
 To start the aerocom-automation-tools for e.g. the model **CAM4-Oslo.A2.CTRL** just type the following command into a shell on one of the PPI login machines:
 ```
+aerocom-tool-automation.py CAM4-Oslo.A2.CTRL
+```
+
+
+There is also a help screen printed by running ```aerocom-tool-automation.py -h```:
+```
 usage: aerocom-tool-automation.py [-h] [--variable VARIABLE]
                                   [--modelyear MODELYEAR] [--obsyear OBSYEAR]
                                   [--tooldir TOOLDIR] [--nosend] [-p] [-v]
