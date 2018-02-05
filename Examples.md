@@ -37,7 +37,7 @@ ${BASEDIR}aerocom-users-database/ECMWF/,
 
 ```
 
-## C3S Aerosol
+## usage for the C3S Aerosol project
 For the C3S_Aerosol project we need the following parameters:
 * always use htap filters (works only with 1 x 1 degrees model resolution and global coverage)
 * turn on satellite flag (removes observations in the time series plots where there are no 'model' data)
@@ -86,7 +86,7 @@ cd /lustre/storeA/project/aerocom/aerocom2/EMEP_SVN_TEST/
 mkdir -p EMEP_TEST_rv4_14.2017.ReportingTest/renamed
 /home/aerocom/bin/EMEPPolar2AerocomLatLon.sh /lustre/storeB/project/fou/kl/emep/ModelRuns/2017_REPORTING/TEST_rv4_14.2015/Base_day.nc EMEP_TEST_rv4_14.2017.ReportingTest 2015 EMEP_TEST_rv4_14.2017.ReportingTest/renamed
 ```
-## Observations only
+## plotting Observations only (for observations data updates)
 note that the --obsnetwork switch is mandatory here. 
 ### plot AERONET Sun version 3 level 2.0; all years; all variables:
 ```
