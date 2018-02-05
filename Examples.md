@@ -1,6 +1,42 @@
 # Example collection
 Collection of different usages of the aerocom-automation-tools.
 
+## most basic usage:
+The most basic usage will plot all variables and all years using the default observations network of all given models:
+```
+aerocom-tool-automation.py IASI_LMD_V2.2.DN
+```
+The models are searched at the following locations on the file system 
+(please replace ```${BASEDIR}``` with ```/lustre/storeA/project/aerocom/```):
+```
+${BASEDIR}aerocom-users-database/ECMWF/,
+  ${BASEDIR}aerocom-users-database/C3S-Aerosol/,
+  ${BASEDIR}aerocom1/,
+  ${BASEDIR}aerocom2/,
+  ${BASEDIR}aerocom-users-database/ECLIPSE,
+  ${BASEDIR}aerocom-users-database/SATELLITE-DATA/,
+  ${BASEDIR}aerocom-users-database/CCI-Aerosol/CCI_AEROSOL_Phase2/,
+  ${BASEDIR}aerocom-users-database/ACCMIP/,
+  ${BASEDIR}aerocom-users-database/ECMWF/,
+  ${BASEDIR}aerocom2/EMEP_COPERNICUS/,
+  ${BASEDIR}aerocom2/EMEP/,
+  ${BASEDIR}aerocom2/EMEP_GLOBAL/,
+  ${BASEDIR}aerocom2/EMEP_SVN_TEST/,
+  ${BASEDIR}aerocom2/NorESM_SVN_TEST/,
+  ${BASEDIR}aerocom2/INCA/,
+  ${BASEDIR}aerocom-users-database/HTAP-PHASE-I/,
+  ${BASEDIR}aerocom-users-database/HTAP-PHASE-II/,
+  ${BASEDIR}aerocom-users-database/AEROCOM-PHASE-I/,
+  ${BASEDIR}aerocom-users-database/AEROCOM-PHASE-II/,
+  ${BASEDIR}aerocom-users-database/AEROCOM-PHASE-III/,
+  ${BASEDIR}aerocom-users-database/AEROCOM-PHASE-III/OsloCTM3_TEST/,
+  ${BASEDIR}aerocom-users-database/AEROCOM-PHASE-III-Trend/,
+  ${BASEDIR}aerocom-users-database/CCI-Aerosol/CCI_AEROSOL_Phase1/,
+  ${BASEDIR}aerocom-users-database/AEROCOM-PHASE-II-IND3/,
+  ${BASEDIR}aerocom-users-database/AEROCOM-PHASE-II-IND2/,
+
+```
+
 ## C3S Aerosol
 * always use htap filters (works only with 1 x 1 degrees model resolution)
 * turn on satellite flag (removes observations in the time series plots where there are no 'model' data)
