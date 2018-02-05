@@ -1,7 +1,7 @@
 After running a number of job using the aerocom-automation-tools you might be interested which parameters ran successfully and which not. The aerocom-automation-tools provide a small tool to do exactly that:
 
 # ATAStats.py
-Help:
+Running ```ATAStats.py -h``` prints out the following help screen:
 ```
 usage: ATAStats.py [-h] [-d DIRECTORY] [-m] [--deletelogs] [-f] [-n] [-v] [-a]
 
@@ -11,7 +11,7 @@ optional arguments:
   -h, --help            show this help message and exit
   -d DIRECTORY, --directory DIRECTORY
                         use directory. Defaults to
-                        /lustre/storeB/project/aerocom/logs/runlog
+                        /lustre/storeA/project/aerocom/logs/runlog
   -m, --movelogs        move successfully run log files to <success directory>
   --deletelogs          delete successfully run log files
   -f, --failedonly      list only failed jobs
@@ -19,7 +19,13 @@ optional arguments:
   -v, --verbose         be verbose
   -a, --allusers        analyse all logfiles, not just your own
 ```
-As a default, it analyses only log files of the current user. To get a list of failed jobs and idea of what went wrong please use  
+As a default, it analyses only log files of the current user. 
+
+At first you might want to delete log files of successfully run jobs from time to time. This is done by running the following command:
+```
+ATAStats.py --deletelogs
+```
+To get a list of failed jobs and idea of what went wrong please use  
 ```
 ATAStats.py -f
 ```
