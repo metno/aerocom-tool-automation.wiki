@@ -9,18 +9,14 @@ The most basic usage is to just start the aerocom-automation-tools for a single 
 
 To start the aerocom-automation-tools for e.g. the model **CAM4-Oslo.A2.CTRL** just type the following command into a shell on one of the PPI login machines:
 ```
-aerocom-tool-automation.py CAM4-Oslo.A2.CTRL
-```
-There's more things one can supply via the command line:  
-```
-jang@xvis-m4a:~/data/aerocom-tool-automation$ aerocom-tool-automation.py -h
 usage: aerocom-tool-automation.py [-h] [--variable VARIABLE]
                                   [--modelyear MODELYEAR] [--obsyear OBSYEAR]
                                   [--tooldir TOOLDIR] [--nosend] [-p] [-v]
                                   [--script SCRIPT] [--debug]
                                   [--numcpu NUMCPU] [--idl IDL]
                                   [--outputdir OUTPUTDIR]
-                                  [--obsnetwork OBSNETWORK]
+                                  [--obsnetwork OBSNETWORK] [--forecast]
+                                  [--htapfilters] [--aodtrends]
                                   model
 
 aerocom-automation-tools Program to automate aerocom-tool plotting based on
@@ -36,11 +32,14 @@ optional arguments:
                         seperated.
   --modelyear MODELYEAR
                         model years to run; use 9999 for climatology, leave
-                        out for all years; comma separated list
+                        out for all years; comma separated list; Use this to
+                        limit the plotting of the OBSERVATION-ONLY model to
+                        certain years.
   --obsyear OBSYEAR     observation years to run; use 9999 for climatology,
                         leave out for same as model year
   --tooldir TOOLDIR     set the directory of the aerocom-tools; if unset
-                        ${HOME}/aerocom-tools/ will be used
+                        /modules/xenial/user-apps/aerocom/aerocom-
+                        tools4all/aerocom-tools will be used
   --nosend              switch off webserver upload
   -p, --print           switch on idl include file name printing to stdout.
                         Might be useful for external programs
@@ -55,13 +54,20 @@ optional arguments:
                         default
   --outputdir OUTPUTDIR
                         directory where the idl include files will be put.
-                        Default is <tooldir>/batching. Directory needs to
-                        exist.
+                        Default is <tooldir>/batching/<user name>. Directory
+                        needs to exist.
   --obsnetwork OBSNETWORK
-                        run all variables for a certain obs network; Supported
-                        are AERONETSun2.0, AERONETSunNRT, AeronetSunSDADaily,
-                        AeronetSunV3L15Daily, EAAQeRep, EBASMC
-
+                        OBERVATIONS-ONLY mode: run all variables for a certain
+                        obs network; model mode: Run a variable with a non
+                        standard obs network. Supported are AERONETSun2.0,
+                        AERONETSunNRT, AeronetSDAV3L20Daily,
+                        AeronetSunSDADaily, AeronetSunV3L15Daily,
+                        AeronetSunV3L20Daily, EAAQeRep, EBASMC
+  --forecast            forecast mode for CAMS; daily maps only, nothing else
+  --htapfilters         also run the htap filters; model has to have 1x1
+                        degree resolution at the moment
+  --aodtrends           run the AODTREND filters
+                        AODTREND95TO12,AODTREND,AODTREND95
 ```
 
 You might want to continue with learning about the [helper programs](https://github.com/metno/aerocom-tool-automation/wiki/Helper-programs) or the [log file analysis](https://github.com/metno/aerocom-tool-automation/wiki/log-file-analysis) page.
