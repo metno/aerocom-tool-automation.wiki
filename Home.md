@@ -8,45 +8,18 @@ This wiki describes the usage of the aerocom-automation-tools at Met Norway on t
 ## What is the aerocom-tool-automation software?
 It's a python 3 based software to run the so called [aerocom-tools](https://github.com/metno/aerocom-tools), a system to produce the plots of the [aerocom phase 2 interface](http://aerocom.met.no/cgi-bin/AEROCOM/aerocom/surfobs_annualrs.pl). It's based on the proprietary software IDL.
 
-## Installation
-The aerocom-tools are mostly run on the Parallel Processing Infrastructure (PPI), (e.g. vis-m1, xvis-m4a, etc.). Because the institute has only a very limited number of IDL licenses, it is only possible on the login nodes to start several instances of IDL in parallel.
+## Where are the aerocom-automation-tools available:
+The aerocom-automation-tools are available on the Met Norway xenial PPI machines (named xvis-m* as of February 2017). To use them you have to login to one of the login nodes and load the aerocom/aerocom-tools4all module:
 
-### Prerequests
-All these commands need to be run on one of the xenial PPI machines (named xvis-m* as of February 2017)
 * login to one of the PPI login nodes:  
 ```
-ssh xvis-m4b
+ssh xvis-m3b
 ```
-* get the most recent version of the aerocom-tools in the directory aerocom-tools in your home directory type 
+* load the aerocom/aerocom-tools4all module
 ```
-cd
-git clone git@github.com:metno/aerocom-tools.git
+module load aerocom/aerocom-tools4all
 ```
-* activate the IDL 8.3 environment:  
-```
-module load aerocom-IDL/8.3
-```
-* activate the aerocom python3 environment:  
-```
-module load aerocom/anaconda3-stable
-````
-If you know that you will use only this python version, you can put this line into your .bashrc.
-* To clone the aerocom-automation-tools to the directory *aerocom-automation-tools* in your home directory, type  
-```
-cd
-```
-  
-The next step will by default create a sub directory `aerocom-tool-automation`
-* clone the aerocom-automation-tools:  
-```
-git clone git@github.com:metno/aerocom-tool-automation.git
-```
-* Run the installation script (not mandantory, but recommended)  
-```
-~/aerocom-tool-automation/install.sh
-```
-This script puts some symbolic links in `${HOME}/bin`.  
-The directory will be created if it it does not exist. If you are using the standard .bashrc, `${HOME}/bin` will be added to your path when you login the next time.  
+This will also load the modules ```aerocom/anaconda3-stable``` and ```aerocom-IDL/8.5.1```
 
 Please go on reading the [usage](https://github.com/metno/aerocom-tool-automation/wiki/Usage) page now.
 
