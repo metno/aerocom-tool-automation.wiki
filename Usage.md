@@ -70,4 +70,4 @@ optional arguments:
                         AODTREND95TO12,AODTREND,AODTREND95
 ```
 
-You might want to continue with learning about the [helper programs](https://github.com/metno/aerocom-tool-automation/wiki/Helper-programs) or the [log file analysis](https://github.com/metno/aerocom-tool-automation/wiki/log-file-analysis) page.
+You might want to continue with learning about the [helper programs](https://github.com/metno/aerocom-tool-automation/wiki/Helper-programs), the [log file analysis](https://github.com/metno/aerocom-tool-automation/wiki/log-file-analysis) page or the [example usage](https://github.com/metno/aerocom-tool-automation/wiki/Examples) page.
