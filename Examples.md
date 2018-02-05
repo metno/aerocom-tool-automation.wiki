@@ -2,7 +2,10 @@
 Collection of different usages of the aerocom-automation-tools.
 
 ## C3S Aerosol
-### standard plot for new retrieval version (satellite flag likely missing at the moment)
+* always use htap filters (works only with 1 x 1 degrees model resolution)
+* turn on satellite flag (removes observations in the time series plots where there are no 'model' data)
+
+### standard plot for new retrieval version (satellite flag missing at the moment)
 ```
 aerocom-tool-automation.py -v --htapfilters IASI_LMD_V2.2.AN
 ```
