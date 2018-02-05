@@ -38,12 +38,13 @@ ${BASEDIR}aerocom-users-database/ECMWF/,
 ```
 
 ## C3S Aerosol
-* always use htap filters (works only with 1 x 1 degrees model resolution)
+For the C3S_Aerosol project we need the following parameters:
+* always use htap filters (works only with 1 x 1 degrees model resolution and global coverage)
 * turn on satellite flag (removes observations in the time series plots where there are no 'model' data)
 
 ### standard plot for new retrieval version (satellite flag missing at the moment)
 ```
-aerocom-tool-automation.py -v --htapfilters IASI_LMD_V2.2.AN
+aerocom-tool-automation.py -v --htapfilters AATSR_SU_v4.3
 ```
 
 ### run only AODTREND and AODTREND95 filters for the variable od550aer
