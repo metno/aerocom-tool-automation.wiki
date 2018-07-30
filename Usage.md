@@ -77,3 +77,5 @@ optional arguments:
 ```
 
 You might want to continue with learning about the [helper programs](https://github.com/metno/aerocom-tool-automation/wiki/Helper-programs), the [log file analysis](https://github.com/metno/aerocom-tool-automation/wiki/log-file-analysis) page or the [example usage](https://github.com/metno/aerocom-tool-automation/wiki/Examples) page.
+
+**Please note that the module aerocom/aerocom-tools4all brings its own version of the aerocom-tools. This is a shared environment where exactly the same jobs started by different users at the same time will influence each other**
