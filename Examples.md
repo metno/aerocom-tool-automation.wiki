@@ -36,6 +36,24 @@ ${BASEDIR}aerocom-users-database/ECMWF/,
   ${BASEDIR}aerocom-users-database/AEROCOM-PHASE-II-IND2/,
 
 ```
+## check which jobs are still running
+The jobs are run under the control of gnu screen to enable logging the the idl output. Still running jobs can be seen using the command
+```
+screen -ls
+```
+The output will look like this:
+```
+There are screens on:
+	175115.ECMWF_OSUITE_NRT_od550so4_2018_xvis-m4a	(30. juli 2018 kl. 08.27 +0000)	(Detached)
+	174825.ECMWF_OSUITE_NRT_od550oa_2018_xvis-m4a	(30. juli 2018 kl. 08.27 +0000)	(Detached)
+	174642.ECMWF_OSUITE_NRT_od550dust_2018_xvis-m4a	(30. juli 2018 kl. 08.27 +0000)	(Detached)
+	174513.ECMWF_OSUITE_NRT_od550bc_2018_xvis-m4a	(30. juli 2018 kl. 08.27 +0000)	(Detached)
+	174369.ECMWF_OSUITE_NRT_od550aer_2018_xvis-m4a	(30. juli 2018 kl. 08.27 +0000)	(Detached)
+	174076.ECMWF_OSUITE_NRT_alertdust_2018_xvis-m4a	(30. juli 2018 kl. 08.27 +0000)	(Detached)
+	173919.ECMWF_OSUITE_NRT_alertaer_2018_xvis-m4a	(30. juli 2018 kl. 08.27 +0000)	(Detached)
+
+```
+The model name the variable name and the year is indicated in the name of the screen session.
 
 ## usage for the C3S Aerosol project
 For the C3S_Aerosol project we need the following parameters:
