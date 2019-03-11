@@ -1,4 +1,8 @@
 # FAQ
+## where are the statics files created by the aerocom/aerocom-tools4all module stored?
+```
+/lustre/storeA/project/aerocom/user_data/aerocom-tools/data/
+```
 ## where are the log files of the aerocom-automation-tools on the PPI?
 ```
 /lustre/storeA/project/aerocom/logs/runlog
