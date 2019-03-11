@@ -22,7 +22,9 @@ usage: aerocom-tool-automation.py [-h] [--variable VARIABLE]
                                   [--numcpu NUMCPU] [--idl IDL]
                                   [--outputdir OUTPUTDIR]
                                   [--obsnetwork OBSNETWORK] [--forecast]
-                                  [--htapfilters] [--aodtrends]
+                                  [--htapfilters] [--htapfiltersonly]
+                                  [--aodtrends] [--plotdailyts] [--addsubvars]
+                                  [--notimeseries]
                                   model
 
 aerocom-automation-tools Program to automate aerocom-tool plotting based on
@@ -44,8 +46,7 @@ optional arguments:
   --obsyear OBSYEAR     observation years to run; use 9999 for climatology,
                         leave out for same as model year
   --tooldir TOOLDIR     set the directory of the aerocom-tools; if unset
-                        /modules/xenial/user-apps/aerocom/aerocom-
-                        tools4all/aerocom-tools will be used
+                        /home/jang/data/aerocom-tools/ will be used
   --nosend              switch off webserver upload
   -p, --print           switch on idl include file name printing to stdout.
                         Might be useful for external programs
@@ -71,8 +72,14 @@ optional arguments:
   --forecast            forecast mode for CAMS; daily maps only, nothing else
   --htapfilters         also run the htap filters; model has to have 1x1
                         degree resolution at the moment
+  --htapfiltersonly     only include the HTAP pixel based filters
   --aodtrends           run the AODTREND filters
                         AODTREND95TO12,AODTREND,AODTREND95
+  --plotdailyts         also plot daily time series
+  --addsubvars          add sub variables; works only for the variable
+                        od550aer atm.
+  --notimeseries        switch off time series plotting
+
 ```
 
 You might want to continue with learning about the [helper programs](https://github.com/metno/aerocom-tool-automation/wiki/Helper-programs), the [log file analysis](https://github.com/metno/aerocom-tool-automation/wiki/log-file-analysis) page or the [example usage](https://github.com/metno/aerocom-tool-automation/wiki/Examples) page.
