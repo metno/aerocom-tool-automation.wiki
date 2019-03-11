@@ -54,8 +54,7 @@ optional arguments:
                         <tooldir>/StartScreenWithLogging.sh
   --debug               switch on debug mode: Do NOT start idl, just print
                         what would be done
-  --numcpu NUMCPU       Number of Processes to start. Default is using half of
-                        the number of logical cores available.
+  --numcpu NUMCPU       Number of Processes to start. Default is using 4.
   --idl IDL             location of the idl binary. Uses $IDL_DIR/bin/idl as
                         default
   --outputdir OUTPUTDIR
