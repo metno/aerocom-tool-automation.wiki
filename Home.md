@@ -21,5 +21,9 @@ module load aerocom/aerocom-tools4all
 ```
 This will also load the modules ```aerocom/anaconda3-stable``` and ```aerocom-IDL/8.5.1```
 
+In case you want to use the newer IDL version 8.7 please use the module aerocom/aerocom-tools4all-idl-8.7:
+```
+module load aerocom/aerocom-tools4all-idl-8.7
+```
 Please go on reading the [usage](https://github.com/metno/aerocom-tool-automation/wiki/Usage) page now.
 
